@@ -1,6 +1,6 @@
 # comfy-codesearch-cli
 
-CLI for [ComfyUI Code Search](https://cs.comfy.org) — search code across ComfyUI repositories from your terminal.
+CLI for [ComfyUI Code Search](https://cs.comfy.org) — search code across ComfyUI public repositories from your terminal.
 
 ## Install
 
@@ -38,6 +38,20 @@ comfy-codesearch repo "comfy"
 ## Environment
 
 Set `CS_SERVICE` to override the API endpoint (defaults to `https://comfy-codesearch.vercel.app`).
+
+## AI Skill
+
+This CLI is also available as an AI agent skill. Once installed, your AI coding agent can search ComfyUI code on your behalf.
+
+### Install
+
+```bash
+npx skills add Comfy-Org/comfy-codesearch-cli
+```
+
+### What it enables
+
+Your AI agent will be able to search code across ComfyUI repositories using `comfy-codesearch` — useful for finding implementations, understanding APIs, and looking up patterns across the ComfyUI ecosystem.
 
 ## License
 
